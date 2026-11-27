@@ -1,0 +1,6 @@
+{
+  "name": "رواء القرآن",
+  "description": "منصة رواء القرآن الإسلامية الشاملة للقرآن الكريم والذكر والعبادة ومواقيت الصلاة والأذكار والأحاديث والأدعية والتعلم اليومي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

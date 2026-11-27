@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">رواء القرآن</string>
+    <string name="tagline_arabic">رفيقك اليومي للقرآن والذكر والطمأنينة</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_tasbih">السبحة</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_more">المزيد</string>
+    <string name="channel_dhikr_name">منبه الذكر كل ٢٠ دقيقة</string>
+    <string name="channel_dhikr_desc">تذكيرات مستمرة بذكر الله وأذكار الصباح والمساء وورد القرآن</string>
+    <string name="channel_prayer_name">تنبيهات مواقيت الصلاة</string>
+    <string name="channel_prayer_desc">تذكيرات بمواقيت الصلوات الخمس</string>
+    <string name="channel_admin_name">إشعارات منصة رواء القرآن</string>
+    <string name="channel_admin_desc">تنبيهات وإرشادات عامة من إدارة المنصة</string>
+</resources>
