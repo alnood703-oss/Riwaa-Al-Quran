@@ -22,13 +22,16 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
 
-      - name: Accept preinstalled Android SDK licenses
+      - name: Prepare Android SDK 36.1 and licenses
         run: |
-          echo "ANDROID_HOME=${ANDROID_HOME:-/usr/local/lib/android/sdk}"
           SDK_DIR="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          sudo chown -R "$(whoami)" "$SDK_DIR"
+          mkdir -p "$SDK_DIR/licenses"
+          printf "\n24333f8a63b6825ea9c5514f83c2829b004d1fee\n84831b9409646a918e30573bab4c9c91346d8abd\nd56f5187479451eabf01fb78af6dfcb131a6481e\n" > "$SDK_DIR/licenses/android-sdk-license"
           SDK_MGR="$(command -v sdkmanager || find "$SDK_DIR" -name sdkmanager -type f 2>/dev/null | head -n 1)"
           if [ -n "$SDK_MGR" ]; then
-            yes | "$SDK_MGR" --licenses > /dev/null 2>&1 || true
+            (yes || true) | "$SDK_MGR" --licenses > /dev/null 2>&1 || true
+            "$SDK_MGR" "platforms;android-36.1" "build-tools;36.0.0" "platform-tools"
           fi
 
       - name: Install Gradle 9.3.1
